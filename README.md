@@ -3,7 +3,7 @@
 <p align="center">
   🚀 Full Stack (MERN) Developer <br/>
   💻 3+ Years of Professional Experience <br/>
-  🏢 Full Stack Developer at Poliarc Services Pvt. Ltd. <br/>
+  🏢 Full Stack Developer at Idea Helix India Pvt. Ltd. <br/>
   📍 Vill. Badsa, Jhajjar, Haryana, India
 </p>
 
