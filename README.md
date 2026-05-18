@@ -26,8 +26,13 @@ I enjoy working on **end-to-end product development** and solving real-world pro
 
 ### 💼 Professional Experience
 
+**Reactjs Developer – Idea Helix India Pvt. Ltd.**  
+*Mar 2026 – Present*  
+- Working on **American Base Law related project**
+- Implementing **role-based dashboards and real-time features using Socket.IO**
+
 **Full Stack Developer – Poliarc Services Pvt. Ltd.**  
-*Aug 2025 – Present*  
+*Aug 2025 – Feb 2026*  
 - Working on **Election & Political Management Software**
 - Developing modules for **campaign tracking, voter management, and group communication**
 - Implementing **role-based dashboards and real-time features using Socket.IO**
@@ -37,12 +42,6 @@ I enjoy working on **end-to-end product development** and solving real-world pro
 - Built **NGO websites, ERP systems, eCommerce platforms, and temple booking systems**
 - Integrated **payment gateways, booking workflows, and admin dashboards**
 - Delivered secure, scalable, and user-friendly solutions
-
-**Full Stack Developer – RKM Tech Research & Development**  
-*Feb 2023 – Nov 2023*  
-- Developed **Hospital Management Systems and Gaming Dashboards**
-- Built backend APIs and admin panels
-- Supported Android gaming apps with scalable backend systems
 
 ---
 
